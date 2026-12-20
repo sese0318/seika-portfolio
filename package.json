@@ -1,0 +1,57 @@
+{
+  "name": "seika-karamatsu-portfolio",
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --mode development",
+    "build": "node tools/build.mjs --world",
+    "build:site": "node tools/build.mjs",
+    "serve": "node tools/serve.mjs dist 4174",
+    "site": "node tools/serve.mjs site 4173",
+    "compress": "node scripts/compress.js static/"
+  },
+  "author": "",
+  "license": "MIT",
+  "description": "Portfolio of Seika Karamatsu. A plain page plus a 3D world built on folio-2025 by Bruno Simon (MIT).",
+  "dependencies": {
+    "@dimforge/rapier3d": "^0.19.3",
+    "@gltf-transform/cli": "^4.1.0",
+    "@gltf-transform/core": "^4.2.1",
+    "@gltf-transform/extensions": "^4.2.1",
+    "@gltf-transform/functions": "^4.2.1",
+    "@tweakpane/plugin-camerakit": "^0.3.0",
+    "@tweakpane/plugin-essentials": "^0.2.1",
+    "@vitejs/plugin-basic-ssl": "^2.3.0",
+    "camera-controls": "^3.1.2",
+    "dotenv": "^18.0.9",
+    "emoji-regex": "^11.0.0",
+    "glob": "^13.0.0",
+    "gsap": "^3.15.1",
+    "howler": "^2.2.4",
+    "msgpack-lite": "^0.2.2",
+    "normalize-wheel": "^1.0.1",
+    "seedrandom": "^3.0.5",
+    "sharp": "^0.34.5",
+    "stats-gl": "^4.2.3",
+    "stylus": "^0.64.0",
+    "three": "^0.187.0",
+    "tweakpane": "^4.0.5",
+    "uuid": "^14.0.3",
+    "vite": "^8.3.5",
+    "vite-plugin-node-polyfills": "^0.28.0",
+    "vite-plugin-restart": "^2.0.0",
+    "vite-plugin-wasm": "^3.6.0"
+  },
+  "overrides": {
+    "vite-plugin-restart": {
+      "vite": "$vite"
+    }
+  },
+  "devDependencies": {
+    "@fontsource-variable/nunito": "^5.3.0",
+    "@fontsource/amatic-sc": "^5.3.0",
+    "@fontsource/nunito": "^5.3.0",
+    "playwright-core": "^1.65.1"
+  },
+  "private": true
+}

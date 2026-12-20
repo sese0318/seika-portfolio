@@ -1,0 +1,37 @@
+// Fonts are served from static/fonts (licence texts are next to the files)
+// The family names are also written in the canvas code (TextCanvas, InteractivePoints and some areas)
+@font-face
+    font-family 'Nunito'
+    font-style normal
+    font-weight 200 1000
+    font-display block
+    src url('/fonts/nunito-latin-wght-normal.woff2') format('woff2')
+
+@font-face
+    font-family 'Amatic SC'
+    font-style normal
+    font-weight 400
+    font-display block
+    src url('/fonts/amatic-sc-latin-400-normal.woff2') format('woff2')
+
+@font-face
+    font-family 'Amatic SC'
+    font-style normal
+    font-weight 700
+    font-display block
+    src url('/fonts/amatic-sc-latin-700-normal.woff2') format('woff2')
+
+.fonts-loader
+    position fixed
+    top calc(100% + 1px)
+    left 0
+
+    .nunito
+        font-family "Nunito", sans-serif
+        font-optical-sizing auto
+        font-weight 400
+        font-style normal
+
+    .amatic-sc
+        font-family "Amatic SC", sans-serif
+        font-weight 700

@@ -1,0 +1,46 @@
+{
+    "about": "Settings for tools/glb/make_letters.py, rebuild.mjs, check.mjs and render_check.py. Paths are relative to the repository root. See tools/glb/README.md.",
+
+    "sourceDir": "private/glb-src",
+    "outputDir": "private/glb-out",
+    "assetNote": "tools/glb/rebuild.mjs",
+
+    "letters": {
+        "text": "SEIKA KARAMATSU",
+        "font": "private/glb-work/font.ttf",
+        "fontMetrics": "private/glb-work/font.metrics.json",
+        "meshes": "private/glb-work/letters.json",
+        "curveResolution": 2,
+        "smoothAngle": 30,
+
+        "parent": "landing",
+        "oldNodePattern": "^refLettersPhysicalDynamic\\.\\d+$",
+        "nodePrefix": "refLettersPhysicalDynamic.",
+        "firstNumber": 10,
+        "colliderPrefix": "cuboid.",
+        "meshPrefix": "letter.",
+
+        "spanFactor": 1,
+        "collider": {
+            "widthFactor": "auto",
+            "heightFactor": "auto",
+            "depthFactor": "auto"
+        }
+    },
+
+    "areas": {
+        "files": [ "areas.glb", "areas-compressed.glb" ],
+        "removeNodes": [ "career", "social", "timeMachine", "awwwards", "cssda", "fwa" ],
+        "replaceLetters": true,
+        "neutralImages": [ "circuitBrand", "circuitLogoWebgl", "circuitLogoWebgpu", "circuitLogoThreejs" ]
+    },
+
+    "respawns": {
+        "files": [ "respawnsReferences.glb", "respawnsReferences-compressed.glb" ],
+        "removeNodes": [ "respawnCareer", "respawnSocial", "respawnTimeMachine", "respawnOnlyFans" ]
+    },
+
+    "check": {
+        "forbiddenWords": [ "bruno", "simon", "sudo", "baguira", "statue", "hetic", "uzik", "immersive", "onlyfans", "journey", "kounine" ]
+    }
+}

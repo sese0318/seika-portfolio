@@ -1,0 +1,49 @@
+<!doctype html>
+<!-- Source of site/assets/share.png (the picture shown when the site link is shared). 1200 x 630.
+     Remake it with:  node tools/capture.mjs tools/share.shots.json site/assets -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:"Nunito";font-weight:200 1000;src:url("../site/assets/fonts/nunito-latin-wght-normal.woff2") format("woff2-variations")}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1200px;height:630px;background:#FFF0E1;color:#2B1A2F;font-family:"Nunito",sans-serif;display:grid;grid-template-columns:1.12fr .88fr;gap:48px;align-items:center;padding:64px 72px}
+.k{font-size:22px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#5F4B64;margin-bottom:20px}
+h1{font-size:112px;font-weight:900;line-height:.98;letter-spacing:-.03em;margin-bottom:28px}
+p{font-size:31px;font-weight:700;line-height:1.35}
+.art{border:5px solid #2B1A2F;border-radius:12px;box-shadow:0 10px 0 #2B1A2F;overflow:hidden}
+.art svg{display:block;width:100%;height:auto}
+</style>
+</head>
+<body>
+<div>
+  <div class="k">Portfolio</div>
+  <h1>Seika<br>Karamatsu</h1>
+  <p>Psychology honors student preparing to transfer into neuroscience.</p>
+</div>
+<div class="art">
+  <svg viewBox="0 0 560 440" xmlns="http://www.w3.org/2000/svg">
+    <rect width="560" height="440" fill="#FFE9CF"/>
+    <path d="M0 120c120-30 260 26 400-6 60-14 110-14 160-4v330H0Z" fill="#FFD5AE"/>
+    <path d="M0 196c90-22 190 18 300 0 100-16 180-10 260 6v238H0Z" fill="#FFBE94"/>
+    <g fill="#FFF8EE"><circle cx="60" cy="50" r="3"/><circle cx="138" cy="92" r="2"/><circle cx="214" cy="38" r="2.5"/><circle cx="302" cy="70" r="2"/><circle cx="486" cy="52" r="3"/><circle cx="524" cy="104" r="2"/><circle cx="388" cy="34" r="2"/></g>
+    <circle cx="396" cy="214" r="80" fill="#FFF6EA"/>
+    <path d="M0 250c58-40 118-46 180-18 54-38 118-44 178-6 62-32 134-28 202 12v202H0Z" fill="#E6957F"/>
+    <path d="M0 316c72-48 152-46 222-8 82-44 192-38 338 10v122H0Z" fill="#A85F7C"/>
+    <g stroke="#2B1A2F" stroke-width="2.5" stroke-linecap="round">
+      <path d="M86 284v-22"/><circle cx="86" cy="246" r="20" fill="#FFD9B8"/>
+      <path d="M470 294v-22"/><circle cx="470" cy="258" r="18" fill="#FFD9B8"/>
+      <path d="M514 304v-20"/><circle cx="514" cy="272" r="14" fill="#F7A886"/>
+    </g>
+    <path d="M0 372c124-38 304-42 560-10v78H0Z" fill="#5B3558"/>
+    <g stroke="#2B1A2F" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M338 342v-30"/><path d="M314 290h44l10 11-10 11h-44Z" fill="#FFF0E1"/>
+      <path d="M192 300l10-20a6 6 0 0 1 5-3h32a6 6 0 0 1 5 3l12 20Z" fill="#FFF0E1"/><path d="M222 277v23"/>
+      <path d="M176 300h88a10 10 0 0 1 10 10v12a6 6 0 0 1-6 6h-98a6 6 0 0 1-6-6v-14a8 8 0 0 1 8-8Z" fill="#F0613A"/>
+      <circle cx="192" cy="330" r="12" fill="#2B1A2F"/><circle cx="248" cy="330" r="12" fill="#2B1A2F"/>
+    </g>
+    <g fill="#FFF0E1"><circle cx="192" cy="330" r="4"/><circle cx="248" cy="330" r="4"/></g>
+  </svg>
+</div>
+</body>
+</html>
